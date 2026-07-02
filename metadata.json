@@ -1,0 +1,8 @@
+{
+  "name": "Campus Connect",
+  "description": "A professional campus-wide community platform featuring a post-based feed with custom algorithms, events RSVP, interest hubs, dynamic polls, academic resource sharing, and full moderation panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
